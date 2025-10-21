@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مساعد الآثار - Athar Assistant</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>مساعد الآثار – Athar Assistant</h1>
+    <p class="subtitle">منصة تعليمية/بحثية لقراءة وترجمة نقوش اليمن القديم وشبه الجزيرة العربية</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>تحميل صورة نقش أو إدخال نص يدوي</h2>
+      <form id="uploadForm">
+        <div class="field">
+          <label>اختر صورة (PNG/JPG)</label>
+          <input type="file" id="imageInput" name="image" accept="image/*" />
+        </div>
+        <div class="divider">أو</div>
+        <div class="field">
+          <label>تفريغ/نص يدوي (إن توفر)</label>
+          <textarea id="manualTranscription" placeholder="اكتب هنا نص النقش إن كان مفروغًا..."></textarea>
+        </div>
+        <button type="submit">تحليل</button>
+      </form>
+      <p class="hint">ملاحظة: التعرف الضوئي على خطوط المسند غير مدعوم رسميًا بعد؛ سيتم تفضيل التفريغ اليدوي إن أدخلته.</p>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>النتيجة</h2>
+      <pre id="answer"></pre>
+      <h3>البيانات المنظمة</h3>
+      <pre id="structured"></pre>
+    </section>
+
+    <section id="history" class="card">
+      <h2>تحليلات سابقة</h2>
+      <div id="historyList"></div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>© 2025 Athar Assistant — أداة تعليمية وبحثية. هذا نموذج أولي قابل للتطوير.</p>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
